@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the original Retinexformer work."
+title: "RetinexFormer-IANS-CGR"
+type: software
+authors:
+  - family-names: Xi
+    given-names: Haixu
+  - family-names: Zhao
+    given-names: Zhiwei
