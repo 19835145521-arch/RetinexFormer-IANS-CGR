@@ -1,0 +1,4 @@
+﻿seed,method,psnr,ssim,n_images,delta_psnr_vs_full,delta_ssim_vs_full,record_origin
+100,Full,21.048002322553653,0.8364267351746286,100,0.0,0.0,Stage41.6A_frozen_Seed100
+200,Full,21.346308900273403,0.8338066572794008,100,0.0,0.0,Stage41.4A_frozen_Full
+300,Full,21.54621266730286,0.837486040521968,100,0.0,0.0,Stage41.4A_frozen_Full
