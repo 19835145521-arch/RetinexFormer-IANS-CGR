@@ -1,0 +1,2 @@
+# Preserve exact source bytes for reproducibility.
+* -text
